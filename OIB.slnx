@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="P1.1.PseudoRnd/P1.1.PseudoRnd.csproj" />
+  <Project Path="P1.2.SecureRnd/P1.2.SecureRnd.csproj" />
+  <Project Path="P3-Hashing/P2-Hashing.csproj" Id="303bd9ad-ea4b-4d85-8f82-df70569e0a9e" />
+  <Project Path="P4-PasswordHashing/P3-PasswordHashing.csproj" Id="16ed0017-de81-4913-99b3-f2e09e16288b" />
+  <Project Path="P5-AES/P5-AES.csproj" Id="35a39953-bced-4436-a43e-0b4bc0e0fb32" />
+  <Project Path="P6-RSA/P6-RSA.csproj" Id="fa0a79c1-053e-4f36-916f-105442de945f" />
+  <Project Path="P7_DigitalSignature/P7_DigitalSignature.csproj" Id="ecd6daa3-8ced-4398-a526-8d9f0a0e5cc0" />
+  <Project Path="P8_AuthAndRoles/P8_AuthAndRoles.csproj" Id="24726f6e-42f9-4c63-a844-12c778e0f00d" />
+  <Project Path="XOREncryption/P4-XOREncryption.csproj" Id="c18ae27c-1da8-4427-8d8f-87d6d67cd525" />
+</Solution>
